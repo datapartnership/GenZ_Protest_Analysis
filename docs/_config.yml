@@ -44,3 +44,6 @@ sphinx:
     html_last_updated_fmt: "%b %d, %Y"
     # Disable epub builder to avoid imghdr module issues in Python 3.14
     exclude_patterns: ['_build', 'Thumbs.db', '.DS_Store']
+    html_extra_path: ['docs/extra_html']
+
+
